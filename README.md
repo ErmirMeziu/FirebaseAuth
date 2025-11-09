@@ -1,50 +1,48 @@
-# Welcome to your Expo app 👋
+# 🔐 Firebase Google Auth with Expo (React Native)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A complete mobile app built with **React Native + Expo** that enables **Google Sign-In using Firebase Authentication**.  
+The app demonstrates secure login logic with **email domain restriction**, allowing **only student accounts (`@student.uni-pr.edu`)** to access the platform.
 
-## Get started
+---
 
-1. Install dependencies
+## 🎯 Project Goal
 
-   ```bash
-   npm install
-   ```
+The main goal of this project is to integrate **Firebase Authentication** with **Expo (React Native)** and implement a **domain-based access restriction** for users.  
+It ensures that only authenticated students from a specific institution can sign in — all others are blocked with a visible “Access Denied” alert.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🚀 Features
+- 🔑 **Google Sign-In** with Firebase Authentication  
+- 🌍 Works seamlessly on **Expo Go (Android, iOS, and Web)**  
+- 🚫 **Restricts access** to emails ending in `@student.uni-pr.edu`  
+- 💾 **Persistent login** using AsyncStorage  
+- 🎨 **Modern dark UI** with profile photo, email, and logout option  
+- 🧭 **Cross-platform compatibility** (mobile & web)
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🧩 Technologies Used
+| Technology | Purpose |
+|-------------|----------|
+| **React Native (Expo SDK 54)** | Cross-platform mobile development |
+| **Firebase v12** | Authentication & backend |
+| **expo-auth-session** | Google OAuth 2.0 handling |
+| **expo-web-browser** | Authentication redirection |
+| **AsyncStorage** | Local session persistence |
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
-
-When you're ready, run:
+## ⚙️ Installation & Setup
+Follow these steps to set up and run the project locally 👇
 
 ```bash
-npm run reset-project
-```
+# Clone this repository
+git clone https://github.com/ermirmeziu/firebase-auth.git
+cd firebase-auth
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+# Install all dependencies
+npm install
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# Start Expo server
+npx expo start
