@@ -15,7 +15,7 @@ export default function Index() {
   console.log("👉 Redirect URI:", AuthSession.makeRedirectUri());
 
   const [request, response, promptAsync] = Google.useAuthRequest({
-    expoClientId: "414159861688-pl0r3aqe8hb4fonmkgs56ai8fq2krq3u.apps.googleusercontent.com",
+    clientId: "414159861688-pl0r3aqe8hb4fonmkgs56ai8fq2krq3u.apps.googleusercontent.com",
     iosClientId: "414159861688-pl0r3aqe8hb4fonmkgs56ai8fq2krq3u.apps.googleusercontent.com",
     webClientId: "414159861688-pl0r3aqe8hb4fonmkgs56ai8fq2krq3u.apps.googleusercontent.com",
     responseType: "id_token",
@@ -31,7 +31,7 @@ export default function Index() {
         .then((result) => {
           const user = result.user;
 
-          if (!user.email.endsWith("@student.uni-pr.edu")) {
+          if (!user.email || !user.email.endsWith("@student.uni-pr.edu")) {
             if (Platform.OS === "web") {
               window.alert("🚫 Access Denied: Only student emails are allowed!");
             } else {
